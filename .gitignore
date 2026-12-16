@@ -74,3 +74,26 @@ Thumbs.db
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+# Android - local configuration and generated files
+/android/local.properties
+/android/.gradle/
+/android/.idea/
+/android/.kotlin/
+/android/build/
+/android/app/build/
+/android/captures/
+/android/app/src/main/assets/public/
+
+# Android - signing files
+*.jks
+*.keystore
+key.properties
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated mobile packages
+*.apk
+*.aab

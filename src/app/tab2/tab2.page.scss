@@ -1,0 +1,196 @@
+ion-content {
+  --background: #101713;
+  --color: #f1f5f2;
+}
+
+ion-toolbar {
+  --background: #17211b;
+  --color: #a3e635;
+  --border-color: #29382d;
+}
+
+ion-title {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.page-heading {
+  margin-bottom: 24px;
+}
+
+.eyebrow {
+  color: #a3e635;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.page-heading h1 {
+  margin: 10px 0;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.page-heading p {
+  color: #a0afa4;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+ion-searchbar {
+  --background: #202c24;
+  --color: #ffffff;
+  --placeholder-color: #a0afa4;
+  --icon-color: #a3e635;
+  --clear-button-color: #a3e635;
+  --border-radius: 12px;
+  --box-shadow: none;
+
+  padding: 0;
+  margin-bottom: 16px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 24px;
+}
+
+ion-button {
+  --background: #a3e635;
+  --color: #14200e;
+  --border-color: #a3e635;
+  --border-radius: 10px;
+
+  font-weight: 600;
+  text-transform: none;
+}
+
+.filters ion-button.button-outline {
+  --background: transparent;
+  --color: #a3e635;
+  --border-color: #a3e635;
+}
+
+.filters ion-button.button-solid {
+  --background: #a3e635;
+  --color: #14200e;
+}
+
+.result-count {
+  font-size: 13px;
+  color: #a0afa4;
+  margin-bottom: 16px;
+}
+
+.episodes-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(min(100%, 300px), 1fr)
+  );
+  gap: 16px;
+}
+
+.episode-card {
+  background: #202c24;
+  border: 1px solid #334639;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.episode-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.episode-code {
+  background: #344b24;
+  color: #a3e635;
+  padding: 7px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.episode-season {
+  color: #a0afa4;
+  font-size: 12px;
+}
+
+.episode-card h2 {
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 18px;
+  overflow-wrap: anywhere;
+}
+
+.episode-details {
+  border-top: 1px solid #334639;
+  padding-top: 10px;
+}
+
+.episode-details p {
+  color: #a0afa4;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 8px 0;
+}
+
+.episode-details strong {
+  color: #e0e8e2;
+}
+
+.state-message {
+  padding: 40px 16px;
+  text-align: center;
+  color: #a0afa4;
+}
+
+.state-message h3 {
+  color: #ffffff;
+}
+
+.error-message {
+  color: #f87171;
+}
+
+ion-spinner {
+  color: #a3e635;
+}
+
+.pagination {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.pagination ion-button {
+  --background: #a3e635;
+  --background-hover: #bef264;
+  --color: #14200e;
+
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.pagination ion-spinner {
+  color: #14200e;
+}
+
+.pagination p {
+  font-size: 12px;
+  color: #a0afa4;
+}
